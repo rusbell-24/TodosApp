@@ -1,0 +1,151 @@
+form {
+    width: 90%;
+    max-width: 400px;
+    background-color: #fff;
+    padding: 33px 40px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+label {
+    text-align: center;
+    font-weight: bold;
+    font-size: 22px;
+    color: #0F172A;
+    margin-bottom: 26px;
+}
+
+textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    resize: none;
+}
+
+textarea::placeholder {
+    color: #A5A5A5;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #0F172A;
+    box-shadow: 0 0 0 3px rgba(99,102,241,0.2);
+}
+
+.TodoForm-buttonContainer{
+    margin-top: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+
+
+}
+
+.TodoForm-button {
+    cursor: pointer;
+    display: inline-block;
+    font-size: 20px;
+    color: #202329;
+    font-weight: 400;
+    width: 120px;
+    height: 48px;
+    border-radius: 2px;
+    border: none;
+    font-family: 'Montserrat';
+}
+
+.TodoForm-button--add {
+    background: #202329;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.TodoForm-button--add:hover {
+  background: #2b3d68;
+}
+
+.TodoForm-button--cancel {
+    background: none;
+    border: none;
+    color: #64748B;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* Mobile */
+@media (max-width: 767px) {
+
+    form {
+        width: 80%;
+        max-width: 340px; /* más compacto */
+        padding: 24px 20px;
+        border-radius: 16px;
+    }
+
+    label {
+        font-size: 18px;
+        margin-bottom: 18px;
+    }
+
+    textarea {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .TodoForm-buttonContainer {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .TodoForm-button {
+        width: 100%;
+        font-size: 16px;
+        height: 44px;
+    }
+
+    .TodoForm-button--add {
+        order: 1;
+        width: 100%;
+    }
+    .TodoForm-button--cancel {
+        order: 2;
+        width: 100%;
+    }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    form {
+        width: 85%;
+        max-width: 380px;
+        padding: 28px 30px;
+    }
+
+    label {
+        font-size: 20px;
+    }
+
+    textarea {
+        font-size: 15px;
+    }
+
+    .TodoForm-button {
+        font-size: 18px;
+        height: 46px;
+    }
+}
