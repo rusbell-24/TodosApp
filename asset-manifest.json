@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/TodosApp/static/css/main.157a4cae.css",
+    "main.js": "/TodosApp/static/js/main.60dbf5ad.js",
+    "index.html": "/TodosApp/index.html",
+    "static/media/delete.svg": "/TodosApp/static/media/delete.f8e04b980f4a347b447ca1bb82768b46.svg",
+    "static/media/check.svg": "/TodosApp/static/media/check.fa4fb594b16385306a04b9c87c0feb55.svg",
+    "main.157a4cae.css.map": "/TodosApp/static/css/main.157a4cae.css.map",
+    "main.60dbf5ad.js.map": "/TodosApp/static/js/main.60dbf5ad.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.157a4cae.css",
+    "static/js/main.60dbf5ad.js"
+  ]
+}
