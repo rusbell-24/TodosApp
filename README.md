@@ -1,75 +1,106 @@
-# Repositorio base del Curso de Introducción a React.js en Platzi
+# 📝 TodosApp
 
-¡Hola, Platzinauta!
+Aplicación web de gestión de tareas desarrollada con React, enfocada en la implementación de operaciones CRUD, manejo de estado con Hooks y diseño responsive, desplegada en producción mediante GitHub Pages.
 
-En este repositorio encontrarás el código de todas las clases del [Curso de Introducción a React.js](https://platzi.com/reactjs). Para empezar solo debes clonar este repositorio (`git clone`), instalar sus dependencias (`npm i`) y ejecutar la aplicación (`npm start`).
 
-La rama principal contiene el código con el que eempezamos el curso. En las demás ramas encontrarás el código de las siguientes clases y finalmente el deploy de la aplicación.
+🔗 **Demo en vivo:**  
+👉 https://rusbell-24.github.io/TodosApp
 
-¡Mucha suerte aprendiendo React! #NuncaParesDeAprender
+---
 
-## Getting Started with Create React App
+## 🚀 Funcionalidades
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+- ✅ Crear nuevas tareas  
+- ✔️ Marcar tareas como completadas  
+- 🗑️ Eliminar tareas  
+- 🔎 Búsqueda en tiempo real  
+- 📊 Contador dinámico de progreso  
+- 📱 Diseño responsive (desktop, tablet y móvil)  
+- 🌙 Interfaz moderna con tema oscuro  
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🛠️ Tecnologías utilizadas
 
-### `npm start`
+- **React**
+- **JavaScript (ES6+)**
+- **CSS3 (Responsive Design)**
+- **Git & GitHub**
+- **GitHub Pages (Deploy)**
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🧠 Conceptos aplicados
 
-### `npm run build`
+- Manejo de estado con Hooks (`useState`)
+- Renderizado condicional
+- Component composition
+- Manejo de eventos
+- Arquitectura modular de componentes
+- Conventional Commits
+- Deploy automatizado con `gh-pages`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📦 Instalación local
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Clona el repositorio y ejecuta el proyecto:
 
-### `npm run eject`
+```bash
+git clone https://github.com/rusbell-24/TodosApp.git
+cd TodosApp
+npm install
+npm start
+```
+La aplicación se ejecutará en:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+`http://localhost:3000`
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🏗️ Build de producción
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Para generar la versión optimizada lista para producción:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm run build
+```
 
-## Learn More
+Esto creará la carpeta build/ con los archivos optimizados.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🚀 Deploy en GitHub Pages
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+El despliegue se realiza automáticamente ejecutando:
 
-### Code Splitting
+```bash
+npm run deploy
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Este comando:
 
-### Analyzing the Bundle Size
+- Ejecuta el build del proyecto
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- Crea (o actualiza) la rama gh-pages
 
-### Making a Progressive Web App
+- Publica el contenido en GitHub Pages
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+- Una vez completado, la aplicación estará disponible en:
 
-### Advanced Configuration
+```
+https://rusbell-24.github.io/TodosApp
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+# 📈 Estado del proyecto
 
-### Deployment
+✔ Proyecto finalizado
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+✔ Funcionalidades completas
 
-### `npm run build` fails to minify
+✔ Deploy activo
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+✔ Diseño responsive implementado
+
+
+## ✨ Autor
+
+Rusbell Ruiz Portocarrero
+
+Proyecto personal enfocado en fortalecer habilidades en React, manejo de estado y desarrollo frontend moderno.
